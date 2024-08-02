@@ -6,7 +6,7 @@
 **GiveAll** is a Minecraft plugin that allows you to give to all online players an item you're holding in your main hand.
 
 # Support
-If you need any help with our plugins, including any questions to ask, any bugs to report, or you just want to chat, [join my Discord server](https://dsc.gg/coldcode)! We offer support through our server, so feel welcome to join if you need any assistance.
+If you need any help with our plugins, including any questions to ask, any bugs to report, or you just want to chat, [join my Discord server](https://discord.colddev.dev)! We offer support through our server, so feel welcome to join if you need any assistance.
 
  
 
