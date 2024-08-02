@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/438570c5-8c4b-4f5b-8471-9edcea52cd74)
+![giveallwiki](https://github.com/user-attachments/assets/eb0baa99-fcb2-4feb-8e36-8aa11e7cc18e)
 
 # What is GiveAll?
 ![Static Badge](https://img.shields.io/badge/Version-v2.0-brightgreen?logo=files&logoColor=ffffff&color=799aca)
